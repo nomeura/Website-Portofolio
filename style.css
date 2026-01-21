@@ -1,0 +1,360 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: #474040;
+    color: #fff;
+}
+#header{
+    height: 100vh;
+    width: 100%;
+    background: url(pictures/Background2.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.container{
+    padding: 10px 10%;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px 0;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 10px 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+nav ul li a::after{  /* efek pas pertama */
+    content: '';
+    height: 3px;
+    width: 0;
+    background: #170047;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+
+nav ul li a:hover::after{  /* efek pas dikenain mouse */
+    content: '';
+    height: 3px;
+    width: 100%;
+    background: #170047;
+    transition: 0.5s;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+}
+
+.header-text{
+    margin-top: 14%;
+    font-size: 30px;
+    margin-left: 0%;
+}
+
+.header-text h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+/*-- About Section --*/
+
+.about{
+    padding: 80px 0;
+    color: #ababab;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.about-col-1{
+    flex-basis: 35%;
+}
+.about-col-1 img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+.about-col-2{
+    flex-basis: 60%;
+}
+
+.subtitle{
+    font-size: 60px;
+    color: #ffdaa1;
+    margin-bottom: 0px;
+    font-weight: 600;
+}
+
+.tab-titles{
+    display: flex;
+    font-size: 24px;
+    margin: 20px 0 40px;
+}
+
+.tab-links{
+    margin-right: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;    
+    position: relative;
+}
+
+.tab-links::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background: #ffdaa1;
+    position:absolute;
+    left: 0;
+    bottom: -8px;
+    transition: 0.5s;
+}
+
+.tab-links.active-link::after{
+    width: 50%;
+}
+
+.tab-contents ul li{
+    list-style: none;
+    margin: 10px 0
+}
+.tab-contents ul li span{
+    color:#ffdaa1;
+    font-size:20px;
+}
+
+.tab-contents{
+    display: none;
+}
+
+.tab-contents.active-tab{
+    display: block;
+}
+
+/*-- Highlights --*/
+
+#highlights{
+    padding: 30px 0;
+    color: #ffffff;
+}
+
+.IELTS-col-1{
+    flex-basis: 35%;
+    margin-top: 30px;
+}
+.IELTS-col-1 img{
+    width: 100%;
+}
+
+.IELTS-col-2{
+    flex-basis: 60%;
+    margin-top: 250px;
+}
+
+.ic-col-1{
+    flex-basis: 60%;
+    margin-top: 250px;
+}
+
+.ic-col-2{
+    flex-basis: 35%;
+    margin-top: 15px;
+}
+.ic-col-2 img{
+    width: 100%;
+}
+
+/*-- Contact --*/
+
+.contact-left{
+    flex-basis: 35%;
+}
+.contact-right{
+    flex-basis: 60%;
+}
+
+.contact-left p{
+    margin: 10px 0;
+}
+
+.contact-left p i{
+    color: #ffcd61;
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.social-icons{
+    margin-top: 30px;
+}
+
+.social-icons a{
+    color: #ffcd61;
+    text-decoration: none;
+    font-size: 30px;
+    margin-right: 15px;
+    display: inline-block;
+}
+
+.social-icons a:hover{
+    color:#ffdaa1;
+    transform: translateY(-5px);
+    transition: 0.5s;
+}
+
+.red-btn{
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ffcd61;
+    color: #000;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: 0.5s;
+}
+
+contact-right form{
+    width: 100%;
+}
+form input, form textarea{
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    border: 0;
+    outline: none;
+    background: #262626;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 6px;
+}
+
+.copyright{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    background: #262626;
+    font-weight: 300;
+    margin-top: 20px;
+}
+
+/*------- CSS for small screens -------*/
+
+nav .fa-solid.fa-bars, nav .fa-regular.fa-circle-xmark{
+    display: none;  
+}
+
+@media only screen and (max-width: 600px){
+    #header{
+    height: 100vh;
+    width: 100%;
+    background: url(pictures/Background-phone.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+    .header-text h1{
+        font-size: 40px;
+        margin-top: 350px;
+    }
+    .header-text p{
+        display:none
+    }
+    nav .fa-solid.fa-bars{
+        color: #fff;
+        font-size: 26px;
+        position: fixed;
+        cursor: pointer;
+        display: block;
+        margin-left: 270px;
+        z-index: 3;
+    }
+    nav ul{
+        position: fixed;
+        top: 0;
+        right: -200px;
+        width: 200px;
+        height: 100vh;
+        background: #fff;
+        padding-top: 50px;
+        z-index: 2;
+        transition: right 0.5s;
+    }
+    nav ul li{
+        display: block;
+        margin: 25px;
+    }
+    nav ul .fa-regular.fa-circle-xmark{
+        display: block;
+        position: absolute;
+        top: 25px;
+        left: 25px;
+        color: #000;
+        font-size: 26px;
+        cursor: pointer;
+    }
+    nav ul li a{
+        color: #000;
+        font-size: 18px;}
+   .subtitle{
+        font-size: 40px;
+   }
+   .about-col-1, .about-col-2, .IELTS-col-1, .IELTS-col-2, .ic-col-1, .ic-col-2, .contact-left, .contact-right{
+        flex-basis: 100%;
+    }
+    .about-col-1{
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
+    .about-col-2, .IELTS-col-2, .ic-col-2{
+        font-size: 18px;
+        margin-top: 20px;
+    }
+    .tab-links{
+        margin-right: 20px;
+        font-size: 16px;
+    }
+    .contact-left, .contact-right{
+        flex-basis: 100%
+    }
+    .copyright{
+        font-size: 14px;
+    }
+}
+
+

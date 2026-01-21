@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baiq Malika Personal Portofolio</title>
+    <link rel="stylesheet" href="style.css"> <!-- buat masukin css -->
+    <script src="https://kit.fontawesome.com/0e225ddd14.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+        <nav>
+            <img src="img/logo.png" class="logo">
+            <ul id="sidemenu">
+               <li><a href="#header">Home</a></li>
+               <li><a href="#about">About Me</a></li>
+               <li><a href="#highlights">Highlights</a></li>
+               <li><a href="#contact">Contact</a></li>
+               <i class="fa-regular fa-circle-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+            <h1>Hi, I'm Baiq<br>Malika Adzkiya Azka</h1>
+            <p>Welcome to my personal portofolio website!</p>
+        </div>
+    </div>
+    </div>
+    <!-- About Section -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="/pictures/Foto-pertama.png" alt="foto-pertama">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="subtitle">About Me</h1>
+                    <p>I'm a highschool student in Al Izzah International Islamic Boarding School Batu who about to graduate in June 2026. I'm particularly strong in Mathematics and English since I was little. Moreover, I enjoyed applying my analytical thinking to programming and computer science projects including this personal website. I regularly joined numerous math competitions such as the Science National Olympiad in Indonesia. In order to develop my leadership skills, I also actively participated in my school's events and social volunteering programs as part of different committees including design, documentation, sponsorship, math competitions, as well as religious activities</p>
+                    
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('achievements')">Achievements</p>
+                        <p class="tab-links" onclick="opentab('experiences')">Experiences</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Mathematics</span><br>Joined and won several national and international math competitions</li>
+                            <li><span>English Proficiency</span><br>Advanced, IELTS Overall Band 7.5</li>
+                            <li><span>Basic Programming</span><br>Created this personal website using HTML, CSS, and JavaScript</li>
+                            <li><span>Leadership</span><br>Participated in school events and social volunteering programs</li>
+                        </ul>
+                    </div>
+                     <div class="tab-contents" id="achievements">
+                        <ul>
+                            <li><span>2025</span><br>1st Winner National Science Olympiad of Batu City</li>
+                            <li><span>2025</span><br>Bronze Medal in Singapore and Asian Schools Math Olympiad</li>
+                            <li><span>2025</span><br>Bronze Medal in Singapore International Math Olympiad Challenge</li>
+                            <li><span>2025</span><br>Silver in Olimpiade Nasional</li>
+                            <li><span>2025</span><br>Bronze Medal in Pekan Olimpiade Sains Nasional</li>
+                            <li><span>2024</span><br>Bronze Medal in Southeast Asian Math Olympiad</li>
+                            <li><span>2023</span><br>Gold Medal in OSSN</li>
+
+                        </ul>
+                    </div>
+                     <div class="tab-contents" id="experiences">
+                        <ul>
+                            <li><span>Volunteer in Generasi Literasi Batch 8</span><br>Raised donations in the form of books and money to distribute to community reading places in Indonesia</li>
+                            <li><span>Fundraising Committee</span><br>Collected donations for the event and managed a profitable photobooth venture</li>
+                            <li><span>Al Izzah Student Overseas Chapter Japan</span><br>Learned new cultures, made new connections, and improved skills in international understanding</li>
+                        </ul>
+                    </div>
+                </div>
+        </div>
+    </div>
+<!-- Highlights -->
+
+<div id="highlights">
+    <div class="container">
+        <h1 class="subtitle">Highlights</h1>
+        <div class="row">   
+            <div class="IELTS-col-1">
+                <img src="/pictures/IELTSOctoberResult.png" alt="ielts-certificate">
+            </div>            
+            <div class="IELTS-col-2">
+                <h2>Band 7.5 on IELTS</h2>
+                <p>Achieved an overall band score of 7.5 in the IELTS exam, demonstrating strong proficiency in English across listening, reading, writing, and speaking skills.</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="ic-col-1">
+                <h2>Medals in International Competitions</h2>
+                <p>Participated in various international competitions, showcasing skills and knowledge on a global platform.</p>
+            </div>
+            <div class="ic-col-2">
+                <img src="/pictures/InternationalCompetitionMedals.png" alt="international-competition-medals">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Contact -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="subtitle">Contact Me</h1>
+                <p><i class="fa-regular fa-paper-plane" style="color: #ffcd61;"></i>adzkiya.azka@gmail.com</p>
+                <p><i class="fa-solid fa-phone" style="color: #ffcd61;"></i>+62 811-2950-608</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/adzkiyazkaa"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/adzkiyazkaa"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@skyyiest"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <a href="pictures/Curriculum-Vitae-Abroad.pdf" download="" class="red-btn">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea rows="6" name="Message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="red-btn">Submit</button>
+                </form>
+        </div>
+    </div>
+</div>
+<div class="copyright">
+        <p>Copyright © Baiq Malika Adzkiya Azka <i class="fa-regular fa-face-smile-beam"></i>  All rights reserved.</p>
+</div>
+        
+
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+ 
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<script>
+
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+</html>
