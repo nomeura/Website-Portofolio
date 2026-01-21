@@ -357,4 +357,9 @@ nav .fa-solid.fa-bars, nav .fa-regular.fa-circle-xmark{
     }
 }
 
+#msg{
+    color: #ffffff;
+    margin-top: 40px;
+    display: block;
+}
 
