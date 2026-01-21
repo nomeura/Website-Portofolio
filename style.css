@@ -71,7 +71,7 @@ nav ul li a:hover::after{  /* efek pas dikenain mouse */
     content: '';
     height: 3px;
     width: 100%;
-    background: #170047;
+    background: #ffdaa1;
     transition: 0.5s;
     position: absolute;
     left: 0;
